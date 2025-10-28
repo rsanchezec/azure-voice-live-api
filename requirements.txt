@@ -1,0 +1,117 @@
+# ====================================================================
+# DEPENDENCIAS DEL PROYECTO - AZURE VOICE LIVE API CLIENT
+# ====================================================================
+#
+# Este archivo contiene todas las dependencias necesarias para ejecutar
+# el cliente de Azure Voice Live API.
+#
+# INSTALACIÓN:
+# pip install -r requirements.txt
+#
+# ====================================================================
+
+# ====================================================================
+# PROCESAMIENTO DE AUDIO
+# ====================================================================
+
+# NumPy - Librería para arrays numéricos y procesamiento de audio
+# Usado para: manipulación de buffers de audio, conversiones de formato
+numpy==2.2.5
+
+# SoundDevice - Captura y reproducción de audio
+# Usado para: acceso a micrófono y altavoces, streaming de audio
+sounddevice==0.5.1
+
+# ====================================================================
+# AUTENTICACIÓN Y AZURE
+# ====================================================================
+
+# Azure Core - Funcionalidades core de Azure SDK
+# Usado para: credenciales base y utilidades de Azure
+azure-core==1.34.0
+
+# Azure Identity - Autenticación con Azure (DefaultAzureCredential)
+# Usado para: autenticación keyless con Microsoft Entra ID
+azure-identity==1.22.0
+
+# ====================================================================
+# COMUNICACIÓN Y RED
+# ====================================================================
+
+# WebSocket Client - Cliente para conexiones WebSocket
+# Usado para: comunicación bidireccional en tiempo real con Azure
+websocket-client==1.8.0
+
+# AIOHTTP - Cliente HTTP asíncrono
+# Usado para: operaciones HTTP asíncronas
+aiohttp==3.11.18
+
+# Requests - Cliente HTTP simple
+# Usado para: llamadas HTTP síncronas
+requests==2.32.3
+
+# URLLib3 - Librería HTTP de bajo nivel
+# Usado por: requests y otras librerías HTTP
+urllib3==2.4.0
+
+# ====================================================================
+# CONFIGURACIÓN Y UTILIDADES
+# ====================================================================
+
+# Python-dotenv - Carga de variables de entorno desde archivo .env
+# Usado para: gestión de configuración y credenciales
+python-dotenv==1.1.0
+
+# Typing Extensions - Extensiones para type hints
+# Usado para: anotaciones de tipo avanzadas
+typing_extensions==4.13.2
+
+# ====================================================================
+# SEGURIDAD Y CRIPTOGRAFÍA (SSL/TLS)
+# ====================================================================
+
+# Certifi - Certificados raíz de CA
+# Usado para: validación de certificados SSL/TLS
+certifi==2025.4.26
+
+# CFfi - Foreign Function Interface para Python
+# Usado por: cryptography para operaciones de bajo nivel
+cffi==1.17.1
+
+# Cryptography - Primitivas criptográficas
+# Usado para: operaciones de cifrado y SSL/TLS
+cryptography==44.0.3
+
+# PyCParser - Parser de C para Python
+# Usado por: cffi para parsear headers de C
+pycparser==2.22
+
+# ====================================================================
+# NOTAS IMPORTANTES
+# ====================================================================
+#
+# PYTHON VERSION:
+# - Mínimo: Python 3.8
+# - Recomendado: Python 3.10+
+# - Probado con: Python 3.8, 3.9, 3.10, 3.11, 3.12
+#
+# SISTEMAS OPERATIVOS:
+# - Windows 10/11 ✓
+# - Ubuntu 20.04+ ✓
+# - macOS 11+ ✓
+#
+# DEPENDENCIAS DEL SISTEMA (PortAudio):
+#
+# LINUX (Ubuntu/Debian):
+# sudo apt-get install python3-dev portaudio19-dev libportaudio2
+#
+# LINUX (Fedora/RHEL/CentOS):
+# sudo dnf install python3-devel portaudio-devel
+#
+# macOS:
+# brew install portaudio
+#
+# WINDOWS:
+# No requiere dependencias adicionales
+#
+# ====================================================================
